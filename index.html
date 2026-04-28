@@ -1,0 +1,36 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex - David</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <header>
+      <h1>📟 Pokédex</h1>
+      <p class="autor">Proyecto David Pastrana</p>
+    </header>
+
+    <section class="controles">
+      <button onclick="saludar()">Saludar</button>
+      <button onclick="darkMode()">🌙 Modo Oscuro</button>
+      <button onclick="cambio()">Modificar</button>
+      <button class="buscar" onclick="obtenerPokemon()">🔍 Ver Pokémon</button>
+    </section>
+
+    <section class="pokedex">
+      <div id="resultado">
+        <p class="placeholder">Presiona "Ver Pokémon"</p>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
